@@ -1,0 +1,9 @@
+# Java class files and build artifacts
+*.class
+*.jar
+
+src/com/example/DBConfig.java
+
+WebContent/WEB-INF/lib/*.jar
+
+.vscode/
